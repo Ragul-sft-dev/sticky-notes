@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #fdf8ec;
+    background-image: radial-gradient(rgba(180, 140, 70, 0.14) 1px, transparent 1px);
+    background-size: 22px 22px;
+    min-height: 100dvh;
+  }
+}
+
+.sticky-shadow {
+  box-shadow:
+    0 2px 4px rgba(15, 23, 42, 0.06),
+    0 10px 24px -8px rgba(15, 23, 42, 0.14);
+}
+
+.sticky-shadow:hover {
+  box-shadow:
+    0 4px 8px rgba(15, 23, 42, 0.08),
+    0 16px 32px -10px rgba(15, 23, 42, 0.18);
+}

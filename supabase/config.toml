@@ -1,0 +1,8 @@
+[functions.process-reminders]
+verify_jwt = false
+
+[functions.checkin-respond]
+verify_jwt = false
+
+[functions.send-test-push]
+verify_jwt = false
